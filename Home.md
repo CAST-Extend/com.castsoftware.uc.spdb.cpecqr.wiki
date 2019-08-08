@@ -43,3 +43,19 @@ The extension will work at application level (after all analyzers)
 ## What results can you expect?
 This extension contains a set of rules which will be run against the Schema of an application and the output will be captured in dashboard.
 
+
+## Known issues
+none reported. Please report the issues to tooling team
+
+## Limitations and potential enhancements
+add any if known enhancement
+
+## Versions
+Version 1.0.0
+
+## Release Notes
+SPDB Custom Quality rules - C, pc, ec
+
+
+
+***

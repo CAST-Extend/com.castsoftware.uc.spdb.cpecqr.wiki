@@ -33,3 +33,13 @@ All supported releases 	Supported
 
 ## Configuration instructions
 Extension should be downloaded and installed as per standard documentation mentioned here : https://doc.castsoftware.com/display/EXTEND/Extending+CAST+AIP
+
+## Operation instructions
+Source preparation and analysis configuration instructions FP supported license key to be used
+
+## Analysis processing
+The extension will work at application level (after all analyzers)
+
+## What results can you expect?
+This extension contains a set of rules which will be run against the Schema of an application and the output will be captured in dashboard.
+

@@ -5,10 +5,10 @@ Warning: The Extension described in this document is delivered as-is. This Exten
 # Table of Content
 * [Introduction](https://github.com/CAST-Extend/com.castsoftware.uc.spdb.cpecqr/wiki#introduction)
 * [In what situation should you install this extension?](https://github.com/CAST-Extend/com.castsoftware.uc.spdb.cpecqr/wiki#in-what-situation-should-you-install-this-extension)
-* CAST AIP versions compatibility
-* Supported DBMS servers## 
-* Configuration instructions
-* Operation instructions
+* [CAST AIP versions compatibility](https://github.com/CAST-Extend/com.castsoftware.uc.spdb.cpecqr/wiki#cast-aip-compatibility)
+* [Supported DBMS servers](https://github.com/CAST-Extend/com.castsoftware.uc.spdb.cpecqr/wiki#supported-dbms-servers)## 
+* [Configuration instructions](https://github.com/CAST-Extend/com.castsoftware.uc.spdb.cpecqr/wiki#configuration-instructions)
+* [Operation instructions](https://github.com/CAST-Extend/com.castsoftware.uc.spdb.cpecqr/wiki#operation-instructions)
 * Analysis processing
 * Checks to be performed upon analysis
 * What results can you expect?
@@ -45,13 +45,15 @@ This extension contains a set of rules which will be run against the Schema of a
 
 
 ## Known issues
-none reported. Please report the issues to tooling team
+None reported. Please report the issues to tooling team.
 
 ## Limitations and potential enhancements
-add any if known enhancement
+Below rules will not violate for all client as this implementation is specific to Client.
+* Close and release file handle, heap memory, database cursor and other system resources in time to avoid system resource exhaustion attack.
+* Security code to consider guarding against SQL injection vulnerabilities.
 
 ## Versions
-Version 1.0.0
+Version 0.1.0
 
 ## Release Notes
 SPDB Custom Quality rules - C, pc, ec

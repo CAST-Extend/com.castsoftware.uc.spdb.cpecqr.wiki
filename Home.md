@@ -40,9 +40,11 @@ Source preparation and analysis configuration instructions FP supported license 
 ## Analysis processing
 The extension will work at application level (after all analyzers)
 
+## Checks to be performed upon analysis
+C file analyzer should be installed.
+
 ## What results can you expect?
 This extension contains a set of rules which will be run against the Schema of an application and the output will be captured in dashboard.
-
 
 ## Known issues
 None reported. Please report the issues to tooling team.

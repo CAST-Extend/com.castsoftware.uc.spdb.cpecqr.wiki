@@ -10,7 +10,7 @@ Warning: The Extension described in this document is delivered as-is. This Exten
 * [Configuration instructions](https://github.com/CAST-Extend/com.castsoftware.uc.spdb.cpecqr/wiki#configuration-instructions)
 * [Operation instructions](https://github.com/CAST-Extend/com.castsoftware.uc.spdb.cpecqr/wiki#operation-instructions)
 * * [Analysis processing](https://github.com/CAST-Extend/com.castsoftware.uc.spdb.cpecqr/wiki#analysis-processing)
-* * Checks to be performed upon analysis
+* * [Checks to be performed upon analysis](https://github.com/CAST-Extend/com.castsoftware.uc.spdb.cpecqr/wiki)
 * [What results can you expect?](https://github.com/CAST-Extend/com.castsoftware.uc.spdb.cpecqr/wiki#what-results-can-you-expect)
 * [Known issues](https://github.com/CAST-Extend/com.castsoftware.uc.spdb.cpecqr/wiki#known-issues)
 * [Limitations and potential enhancements](https://github.com/CAST-Extend/com.castsoftware.uc.spdb.cpecqr/wiki#limitations-and-potential-enhancements)

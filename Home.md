@@ -9,8 +9,8 @@ Warning: The Extension described in this document is delivered as-is. This Exten
 * [Supported DBMS servers](https://github.com/CAST-Extend/com.castsoftware.uc.spdb.cpecqr/wiki#supported-dbms-servers) 
 * [Configuration instructions](https://github.com/CAST-Extend/com.castsoftware.uc.spdb.cpecqr/wiki#configuration-instructions)
 * [Operation instructions](https://github.com/CAST-Extend/com.castsoftware.uc.spdb.cpecqr/wiki#operation-instructions)
-## [Analysis processing](https://github.com/CAST-Extend/com.castsoftware.uc.spdb.cpecqr/wiki#analysis-processing)
-## Checks to be performed upon analysis
+* * [Analysis processing](https://github.com/CAST-Extend/com.castsoftware.uc.spdb.cpecqr/wiki#analysis-processing)
+* * Checks to be performed upon analysis
 * [What results can you expect?](https://github.com/CAST-Extend/com.castsoftware.uc.spdb.cpecqr/wiki#what-results-can-you-expect)
 * [Known issues](https://github.com/CAST-Extend/com.castsoftware.uc.spdb.cpecqr/wiki#known-issues)
 * [Limitations and potential enhancements](https://github.com/CAST-Extend/com.castsoftware.uc.spdb.cpecqr/wiki#limitations-and-potential-enhancements)

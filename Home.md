@@ -47,7 +47,7 @@ C file analyzer should be installed.
 This extension contains a set of rules which will be run against the Schema of an application and the output will be captured in dashboard.
 
 ## Known issues
-None reported. Please report the issues to tooling team.
+As this is customer specific rules, it is yet to be tested in customer source code.
 
 ## Limitations and potential enhancements
 Below rules will not violate for all client as this implementation is specific to Client.

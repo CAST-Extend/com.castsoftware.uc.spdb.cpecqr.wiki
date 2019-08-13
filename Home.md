@@ -75,6 +75,7 @@ Below rules will not violate for all client as this implementation is specific t
 Version 0.0.1
 
 ## Release Notes
+C file analyzer should be installed.
 SPDB Custom Quality rules - C, pc, ec
 
 

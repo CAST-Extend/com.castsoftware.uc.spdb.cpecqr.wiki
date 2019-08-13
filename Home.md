@@ -45,6 +45,23 @@ C file analyzer should be installed.
 
 ## What results can you expect?
 This extension contains a set of rules which will be run against the Schema of an application and the output will be captured in dashboard.
+* [9-1-3] Initialize the variable while defining it.
+* [12-2-5] Return statement cannot return a "pointer" to "stack memory" because that memory exists and is destroyed automatically at the end of the function body.
+* [14-1-1] Once you apply for memory with malloc, you should immediately check whether the pointer value is NULL.
+* [14-1-5] Set the pointer to NULL immediately after freeing memory with free to prevent "wild Pointers."
+* [10-3-1] Boolean variables cannot be compared directly to true, false, or 1, 0.
+* [10-3-2] The integer variable should use  "==" or "! = " directly compared to 0.
+* [10-3-3] Cannot compare a floating point variable to any number with an “==”or "!=".
+* [10-3-4] Pointer variables should use "==" or "! = "compared with NULL.
+* [10-5-3] Each case branch of the switch statement should have comments.
+* [16-2-10] Do not access freed memory
+* [16-3-9] Security code to consider guarding against SQL injection vulnerabilities
+* [9-4-2] You cannot convert a pointer to a non-pointer type or vice versa.
+* [16-3-17] Close and release file handle, heap memory, database cursor and other system resources in time to avoid system resource exhaustion attack.
+* [16-2-12] Ensure that file handler/pointer will be closed as soon as they are no longer needed
+* [5-2-1]To Prevent duplicate references to header files, the #ifndef/#define/#endif structure should be used to create pre-processing blocks.
+* [14-1-3] Avoid array or pointer indices that cross boundaries.
+* [14-1-4] Dynamic memory requests and releases must be matched to prevent memory leaks.
 
 ## Known issues
 As this is customer specific rules, it is yet to be tested in customer source code.

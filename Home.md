@@ -72,7 +72,7 @@ Below rules will not violate for all client as this implementation is specific t
 * Security code to consider guarding against SQL injection vulnerabilities.
 
 ## Versions
-Version 0.1.0
+Version 0.0.1
 
 ## Release Notes
 SPDB Custom Quality rules - C, pc, ec

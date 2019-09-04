@@ -14,8 +14,8 @@ Warning: The Extension described in this document is delivered as-is. This Exten
 * [What results can you expect?](https://github.com/CAST-Extend/com.castsoftware.uc.spdb.cpecqr/wiki#what-results-can-you-expect)
 * [Known issues](https://github.com/CAST-Extend/com.castsoftware.uc.spdb.cpecqr/wiki#known-issues)
 * [Limitations and potential enhancements](https://github.com/CAST-Extend/com.castsoftware.uc.spdb.cpecqr/wiki#limitations-and-potential-enhancements)
-* [Versions](https://github.com/CAST-Extend/com.castsoftware.uc.spdb.cpecqr/wiki#versions)
 * [Release Notes](https://github.com/CAST-Extend/com.castsoftware.uc.spdb.cpecqr/wiki#release-notes)
+* [Versions](https://github.com/CAST-Extend/com.castsoftware.uc.spdb.cpecqr/wiki#versions)
 
 ## Introduction
 The extension contains SPDB customer specific quality rules for C, Header, Pc and Ec files that will detecets and report as violation. The list of the rules are defined below.

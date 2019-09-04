@@ -72,8 +72,8 @@ Below rules will not violate for all client as this implementation is specific t
 * Security code to consider guarding against SQL injection vulnerabilities.
 
 ## Versions
-Version 0.0.1 - Initial version <br>
-Version 0.0.2 - Minor fixes & Documentation
+0.0.1 - Initial version <br>
+0.0.2 - Minor fixes & Documentation
 
 ## Release Notes
 C file analyzer should be installed.

@@ -18,7 +18,7 @@ Warning: The Extension described in this document is delivered as-is. This Exten
 * [Versions](https://github.com/CAST-Extend/com.castsoftware.uc.spdb.cpecqr/wiki#versions)
 
 ## Introduction
-The extension contains SPDB customer specific quality rules for C, Header, Pc and Ec files that will detecets and report as violation. The list of the rules are defined below.
+The extension contains client specific quality rules for C, Header, Pc and Ec files that will detecets and report as violation. The list of the rules are defined below.
 
 ## In what situation should you install this extension?
 This extension should be used compulsorily for every application which will be scanned through CAST AIP. It become more critical when the scope is Function Point.
@@ -77,7 +77,7 @@ Below rules will not violate for all client as this implementation is specific t
 
 ## Release Notes
 C file analyzer should be installed.
-SPDB Custom Quality rules - C, pc, ec
+Custom Quality rules - C, pc, ec
 
 
 
